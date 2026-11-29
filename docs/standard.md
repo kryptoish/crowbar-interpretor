@@ -122,4 +122,6 @@ TODO: more ideation for design & syntax/grammar otherwise start boilerplate and 
 
 <https://github.com/zenoamaro/rust-brainfuck/tree/master>
 
+<https://google.github.io/comprehensive-rust/bare-metal.html>
+
 <https://www.youtube.com/watch?v=A3gTw1ZkeK0>
