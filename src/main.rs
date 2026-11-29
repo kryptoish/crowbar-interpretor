@@ -1,3 +1,5 @@
+#![no_std] // For compatibility with npOS
+
 fn main() {
-    println!("crowbar-exec?");
+    loop {} // Inf loop
 }

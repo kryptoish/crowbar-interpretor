@@ -116,7 +116,7 @@ Output:
 H
 ```
 
-More info on the language (once completed) will exist on <https://esolangs.org/wiki/CMOS>
+More info on the language (once completed) will exist on <https://esolangs.org/wiki/Crowbar_(CMOS)>
 
 TODO: more ideation for design & syntax/grammar otherwise start boilerplate and implementation, make a vim highlight file:
 
